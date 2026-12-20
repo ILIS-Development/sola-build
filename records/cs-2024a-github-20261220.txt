@@ -1,0 +1,14 @@
+Built from https://github.com/ILIS-Development (master), 2026-12-20T02:52:07Z
+Maven image: maven@sha256:99e61abcff91a9b1333463bd8451fb18495d6eba9250ac66a338b518f8278320
+Maven settings file: none
+wa-code 4e88a8511d3165ead5fac02df698a8f5ae50a8fb
+wa-common fb14b221a14bc7e50ff4c5c6693851a454b62acf
+wa-messaging f291837c6999dddcb57c2980cb96bb286edd4a25
+wa-services 5254f2527144586adaacf5012727939f49461c66
+wa-clients ad4bab430106daf1cb4284231292c28c21853df3
+cs-code b1764bcb23cff739e04696a7c1e9b88fa13ce4e7
+cs-common 866f834d6acada02ac0ef94e289fe10754ccc120
+cs-messaging 36ceabbbf38c7779b22d53ff5bf5915520c2c52c
+cs-services ba400f5d5e74ded1312ce46f188ee53ad705d452
+cs-boundary 89af168fa127afbfb7dd69ebaaf53a674675fbdf
+503c04e50244bd78b3c76118e189e36f1afc419f0966c14313adb01984039382  cs-services.ear
